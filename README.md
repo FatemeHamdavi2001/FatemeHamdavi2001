@@ -2,10 +2,11 @@
 
 # Hi, I'm Fateme (Nazanin) Hamdavi 👋
 
-### Computer Science Student · Python Developer · Builder of Play The Game
+### Computer Science Student · Go & Python Developer · Builder of Folio PDF Bot and Play The Game
 
-I build practical web projects, Telegram bots, and playful learning experiences — and I'm growing toward backend development and cybersecurity.
+I build practical Telegram bots, web applications, and playful learning experiences, and I'm growing toward backend development and cybersecurity.
 
+[![Folio PDF Bot](https://img.shields.io/badge/🤖_Folio_PDF_Bot-Try_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FolioPDF_bot)
 [![Play The Game](https://img.shields.io/badge/🎮_Play_The_Game-Live_Contest-7C3AED?style=for-the-badge)](https://playthegame.go.altare.global/)
 [![Instagram](https://img.shields.io/badge/Instagram-@code.uncovered-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code.uncovered/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fateme_Hamdavi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fateme-hamdavi/)
@@ -18,18 +19,37 @@ I build practical web projects, Telegram bots, and playful learning experiences 
 ## ✨ About Me
 
 - 🎓 Computer Science undergraduate at **Malayer University**
-- 🐍 Building with **Python, Django, HTML/CSS, PostgreSQL, and SQLite**
+- 🐹 Building production tools with **Go, Docker, Python, Django, and PostgreSQL**
 - 🤖 Developing **Telegram bots** and practical automation tools
+- 🌐 Working with **TypeScript, React, HTML, and CSS** on the frontend
 - 🛠️ Interested in **website support, troubleshooting, and clean, useful software**
 - 🔐 Learning **networking and cybersecurity** step by step
 - 🌍 Native in **Persian and Arabic**; learning and communicating in English
 - 💻 Available for **fully remote** freelance, internship, and junior opportunities
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🤖 [Folio PDF Bot](https://github.com/FatemeHamdavi2001/Folio_PDF_Bot) · [@FolioPDF_bot](https://t.me/FolioPDF_bot)
+
+A production Telegram bot written in **Go** for PDF editing, document scanning, format conversion, OCR, and AI-powered tools such as voice-to-text, summarization, and translation.
+
+- Fast concurrent handling so multiple users can work at the same time
+- A full PDF toolbox in one chat: scan, merge, convert, rename, and protect
+- AI document assistant for voice transcription, summarization, and translation
+- Containerized with **Docker** and deployed on **Railway**
+
+### 🛡️ [CyberGuard](https://github.com/FatemeHamdavi2001/CyberGuard-Showcase) · [Live Demo](https://cyber-guard-blond-eight.vercel.app/)
+
+A security incident management web application built with **Django** and **PostgreSQL** as my Bachelor's capstone project at Malayer University.
+
+- Structured logging, tracking, and lifecycle management of security incidents
+- Clear role-based workspace for day-to-day incident handling
+- Designed around secure application practices and a tested workflow
+- The live link opens the public login workspace only
 
 ### 🎮 [Play The Game](https://playthegame.go.altare.global/)
 
-A weekly online Computer Science challenge for students and curious programmers.
+A weekly online Computer Science challenge platform for students and curious programmers.
 
 - Timed programming and problem-solving games
 - Admin-controlled stages, game selection, order, time, shields, and scoring settings
@@ -40,8 +60,12 @@ A weekly online Computer Science challenge for students and curious programmers.
 
 <div align="center">
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -63,18 +87,16 @@ A weekly online Computer Science challenge for students and curious programmers.
 
 ## 📂 More Projects
 
-- 🎮 [**PlayTheGame**](https://github.com/FatemeHamdavi2001/PlayTheGame) — the weekly Computer Science contest platform
-- 📈 [**PersonalProgressTracker**](https://github.com/FatemeHamdavi2001/PersonalProgressTracker) — a daily progress tracker built with React, TypeScript, and Vite
-- 🐍 [**PythonTestProject**](https://github.com/FatemeHamdavi2001/PythonTestProject) — Python practice and experiments
-- 🛡️ **CyberGuard** — a Django/PostgreSQL security-incident management university project, currently in progress
+- 📈 [**PersonalProgressTracker**](https://github.com/FatemeHamdavi2001/PersonalProgressTracker) · [Live App](https://fatemehamdavi2001.github.io/PersonalProgressTracker/) : a daily progress tracker built with React, TypeScript, and Vite
+- 🐍 [**PythonTestProject**](https://github.com/FatemeHamdavi2001/PythonTestProject) : Python practice and experiments
 
 ---
 
 <div align="center">
 
-### 💬 Let's connect
+### 💬 Let's Connect
 
-I'm always happy to talk about Python, web development, Telegram bots, programming education, or cybersecurity.
+I'm always happy to talk about Go, Python, web development, Telegram bots, programming education, or cybersecurity.
 
 **Thanks for visiting my profile!** ✨
 
