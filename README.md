@@ -56,6 +56,15 @@ A weekly online Computer Science challenge platform for students and curious pro
 - Leaderboard, player profiles, prizes, feedback, and free-play practice
 - Built to make learning competitive, friendly, and fun
 
+### 📈 [Personal Progress Tracker](https://github.com/FatemeHamdavi2001/PersonalProgressTracker-Showcase) · [Live App](https://personal-progress-tracker-nu.vercel.app/)
+
+A dashboard for logging daily activities, setting goals, and following progress over time, built with **React**, **TypeScript**, and **Firebase**.
+
+- Weekly and monthly reports with charts, streaks, and progress badges
+- Focus timer and a daily checklist for staying on track
+- Jalali calendar with Persian and English views
+- Demo mode, so anyone can try the dashboard without signing up
+
 ## 🛠️ Tech I Work With
 
 <div align="center">
@@ -84,11 +93,6 @@ A weekly online Computer Science challenge platform for students and curious pro
 - Cybersecurity concepts and secure application design
 - Better backend architecture and database design
 - Creative programming education through **[@code.uncovered](https://www.instagram.com/code.uncovered/)**
-
-## 📂 More Projects
-
-- 📈 [**PersonalProgressTracker**](https://github.com/FatemeHamdavi2001/PersonalProgressTracker) · [Live App](https://fatemehamdavi2001.github.io/PersonalProgressTracker/) : a daily progress tracker built with React, TypeScript, and Vite
-- 🐍 [**PythonTestProject**](https://github.com/FatemeHamdavi2001/PythonTestProject) : Python practice and experiments
 
 ---
 
