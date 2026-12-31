@@ -21,7 +21,7 @@ I build practical Telegram bots, web applications, and playful learning experien
 - 🎓 Computer Science undergraduate at **Malayer University**
 - 🐹 Building production tools with **Go, Docker, Python, Django, and PostgreSQL**
 - 🤖 Developing **Telegram bots** and practical automation tools
-- 🌐 Working with **TypeScript, React, HTML, and CSS** on the frontend
+- 🌐 Project experience with **TypeScript and React**, plus **HTML and CSS** on the frontend
 - 🛠️ Interested in **website support, troubleshooting, and clean, useful software**
 - 🔐 Learning **networking and cybersecurity** step by step
 - 🌍 Native in **Persian and Arabic**; learning and communicating in English
@@ -36,7 +36,7 @@ A production Telegram bot written in **Go** for PDF editing, document scanning, 
 - Fast concurrent handling so multiple users can work at the same time
 - A full PDF toolbox in one chat: scan, merge, convert, rename, and protect
 - AI document assistant for voice transcription, summarization, and translation
-- Containerized with **Docker** and deployed on **Railway**
+- Containerized with **Docker** and running on my own server
 
 ### 🛡️ [CyberGuard](https://github.com/FatemeHamdavi2001/CyberGuard-Showcase) · [Live Demo](https://cyber-guard-blond-eight.vercel.app/)
 
@@ -46,8 +46,9 @@ A security incident management web application built with **Django** and **Postg
 - Clear role-based workspace for day-to-day incident handling
 - Designed around secure application practices and a tested workflow
 - The live link opens the public login workspace only
+- Report submitted to my supervisor on 29 December 2026, with the defense ahead
 
-### 🎮 [Play The Game](https://playthegame.go.altare.global/)
+### 🎮 [Play The Game](https://playthegame.go.altare.global/) · [Showcase](https://github.com/FatemeHamdavi2001/PlayTheGame-Showcase)
 
 A weekly online Computer Science challenge platform for students and curious programmers.
 
