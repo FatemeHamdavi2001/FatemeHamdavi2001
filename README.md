@@ -6,11 +6,14 @@
 
 I build practical Telegram bots, web applications, and playful learning experiences, and I'm growing toward backend development and cybersecurity.
 
+[![Personal Website](https://img.shields.io/badge/🌐_Personal_Website-nazanin.podu.dev-8D565F?style=for-the-badge&logoColor=white)](https://nazanin.podu.dev)
 [![Folio PDF Bot](https://img.shields.io/badge/🤖_Folio_PDF_Bot-Try_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FolioPDF_bot)
 [![Play The Game](https://img.shields.io/badge/🎮_Play_The_Game-Live_Contest-7C3AED?style=for-the-badge)](https://playthegame.go.altare.global/)
 [![Instagram](https://img.shields.io/badge/Instagram-@code.uncovered-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code.uncovered/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fateme_Hamdavi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fateme-hamdavi/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Fateme.hamdavi2001@gmail.com)
+
+**Personal Website:** [nazanin.podu.dev](https://nazanin.podu.dev) · [fatemehamdavi.podu.dev](https://fatemehamdavi.podu.dev)
 
 </div>
 
@@ -29,7 +32,7 @@ I build practical Telegram bots, web applications, and playful learning experien
 
 ## 🚀 Featured Projects
 
-### 🤖 [Folio PDF Bot](https://github.com/FatemeHamdavi2001/Folio_PDF_Bot) · [@FolioPDF_bot](https://t.me/FolioPDF_bot)
+### 🤖 [Folio PDF Bot](https://github.com/FatemeHamdavi2001/Folio_PDF_Bot) · [@FolioPDF_bot](https://t.me/FolioPDF_bot) · [Bale](https://ble.ir/foliopdf_bot) · [Mini App](https://folio-miniapp.vercel.app)
 
 A production Telegram bot written in **Go** for PDF editing, document scanning, format conversion, OCR, and AI-powered tools such as voice-to-text, summarization, and translation.
 
@@ -37,6 +40,7 @@ A production Telegram bot written in **Go** for PDF editing, document scanning, 
 - A full PDF toolbox in one chat: scan, merge, convert, rename, and protect
 - AI document assistant for voice transcription, summarization, and translation
 - Containerized with **Docker** and running on my own server
+- Also available on **Bale** as [foliopdf_bot](https://ble.ir/foliopdf_bot), plus a live **[Telegram Mini App](https://folio-miniapp.vercel.app)**
 
 ### 🛡️ [CyberGuard](https://github.com/FatemeHamdavi2001/CyberGuard-Showcase) · [Live Demo](https://cyber-guard-blond-eight.vercel.app/)
 
